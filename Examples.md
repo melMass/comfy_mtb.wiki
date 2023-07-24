@@ -1,3 +1,5 @@
+All the examples use the [RevAnimated model 1.22](https://civitai.com/models/7371?modelVersionId=46846) as well as gsdf/EasyNegative textual inversions ([v1](https://huggingface.co/datasets/gsdf/EasyNegative/blob/main/EasyNegative.safetensors) and [v2](https://huggingface.co/gsdf/Counterfeit-V3.0/blob/main/embedding/EasyNegativeV2.safetensors))
+
 | preview | workflow file | description |
 | ------- | ------------- | ----------- |
 |  <img width=512 src="https://github.com/melMass/comfy_mtb/assets/7041726/6c832349-d10b-4a22-b58f-d5d09fbe29e7"/>| [01-faceswap.json](https://github.com/melMass/comfy_mtb/blob/main/examples/01-faceswap.json)| Showing the basic usage of Face swap using [deepinsight/insightface](https://github.com/deepinsight/insightface) models (i.e what Roop uses), this uses this online image as reference: <p align=center><img width=150 src="https://lucasmuseum.org/assets/general/Lucas_Headshot_Color_web.jpg"/></p> |
