@@ -1,4 +1,4 @@
-All the examples use the [RevAnimated model 1.22](https://civitai.com/models/7371?modelVersionId=46846) as well as gsdf/EasyNegative textual inversions ([v1](https://huggingface.co/datasets/gsdf/EasyNegative/blob/main/EasyNegative.safetensors) and [v2](https://huggingface.co/gsdf/Counterfeit-V3.0/blob/main/embedding/EasyNegativeV2.safetensors))
+All the examples use the [RevAnimated model 1.22](https://civitai.com/models/7371?modelVersionId=46846) as well as gsdf/EasyNegative textual inversions ([v1](https://huggingface.co/datasets/gsdf/EasyNegative/blob/main/EasyNegative.safetensors) and [v2](https://huggingface.co/gsdf/Counterfeit-V3.0/blob/main/embedding/EasyNegativeV2.safetensors)), you should install them if you want to reproduce the exact output from the samples (most examples use fixed seed for this reason), but you are free to use any models
 
 | preview | workflow file | description |
 | ------- | ------------- | ----------- |
