@@ -3,7 +3,7 @@
 This uses this [hack](https://gitlab.com/-/snippets/2395088) to generate seamless image right at the inference stage.
 Results might vary depending on the model and prompt.
 
-Here is a few output from an extended version of the available example. The main difference is that I use an upscale step before running deep bump.
+Here is a few output from an extended version of the available [example](https://github.com/melMass/comfy_mtb/wiki/Examples). The main difference is that I use an upscale step before running [deep bump](nodes-deep-bump).
 
 |albedo|
 |-|
