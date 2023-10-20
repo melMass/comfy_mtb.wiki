@@ -3,6 +3,7 @@
 This node uses the [deep bump](https://github.com/HugoTini/DeepBump) model (GPLv3).
 The 3 inference modes (color -> normals, normals -> curvature, normals -> depth) are all baked into a single node with a dropdown to select the operation.
 Some inputs are only used in some context, UX could be better.
+The inputs are self explanatory, but you should probably experiment a bit with it since inference is quite fast. One thing to be sure is to tick `normals_to_height_seamless` when the input is seamless, see below for more infos.
 
 This example is available in the [base examples list](https://github.com/melMass/comfy_mtb/wiki/Examples). In the example we also use the [Model Patch Seamless](nodes-model-patch-seamless) node in order to have non repeating, tileable textures
 
