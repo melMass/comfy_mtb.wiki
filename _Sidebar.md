@@ -4,10 +4,6 @@
 ---
 * [Nodes](nodes)
     * [Animation Builder](nodes-animation-builder)
-    * [Batch from History](nodes-batch-from-history)
-    * [Debug](nodes-debug)
-    * [Styles Loader](nodes-styles-loader)
-    * [Animation Builder](nodes-animation-builder)
     * [Any To String](nodes-any-to-string)
     * [Batch Float](nodes-batch-float)
     * [Batch Float Assemble](nodes-batch-float-assemble)
