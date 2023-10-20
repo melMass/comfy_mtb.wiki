@@ -1,5 +1,6 @@
 # Comfy MTB
 * [Home](home)
+* [Examples](Examples)
 * [Nodes](nodes)
   * [Animation Builder](nodes-animation-builder)
 ---
