@@ -1,3 +1,35 @@
-# Batch Float
+# Batch Nodes
+
+All nodes in the mtb pack should support batch input already as a lot of the less AI related tools of mtb relies on that for animation.
+Those nodes are meant to be generic enough to build upon yet they are mainly built with animateDiff workflows in mind.
+
+## Batch Floats
+Batch float (`FLOATS` type) are basically a series of value, a list of floats. You can think of it as an analogy to image batches but using numbers instead of images. This can be used to manipulate batches with different values based on the batch index
+
+### Batch Float
 
 Generates a batch of float values with interpolation
+
+
+### Batch Float Assemble
+
+Assembles multiple batches of floats into a single stream (batch)
+
+### Batch Float Fill
+
+Fills a batch float with a single value until it reaches the target length
+
+## Batch Transforms
+Batch transforms are usually paired with Batch values (for now only float exists in mtb)
+
+### Batch Shake
+Applies a shaking effect to batches of images simulating a camera shaking effect
+
+### Batch Transform
+This is exactly like the [Transform Image](nodes-transform-image) node, but it accepts batch values as input
+
+### Batch Shape
+Generates a batch of 2D shapes with optional shading (experimental)
+
+> **Note**
+> This will soon be replaced by a non batch variant, it was an experiment before Batch Make existed
