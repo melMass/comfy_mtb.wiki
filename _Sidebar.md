@@ -5,7 +5,7 @@
 * [Nodes](nodes)
     * [Animation Builder](nodes-animation-builder)
     * [Any To String](nodes-any-to-string)
-    * [**Batch Nodes**](nodes-nodes-batch)
+    * [**Batch Nodes**](nodes-batch)
     * [Batch Float Assemble](nodes-batch-float-assemble)
     * [Batch Float Fill](nodes-batch-float-fill)
     * [Batch Floats From Sound](nodes-batch-floats-from-sound)
