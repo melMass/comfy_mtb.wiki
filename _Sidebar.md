@@ -10,5 +10,4 @@
 
 * **Extras & Guides**
   * [Dynamic Inputs](web-dynamic-inputs)
-  * [Extract Styles](web-extract-styles)
 ---
