@@ -5,4 +5,5 @@
 * [Nodes](nodes)
   * [Animation Builder](nodes-animation-builder)
   * [Batch from History](nodes-batch-from-history)
+  * [Debug](nodes-debug)
 ---
