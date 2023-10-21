@@ -1,4 +1,4 @@
-# Batch from History
+# Get Batch from History
 
 This experimental node does something really simple, it reads the outputs from the history endpoint of Comfy.
 Outputs gets populated by... output nodes. There are various ones but  for instance in core comfy, `Save Image` and `Preview Image` are output nodes.
