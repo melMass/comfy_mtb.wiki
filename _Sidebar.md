@@ -7,6 +7,7 @@
     * [Any To String](nodes-any-to-string)
     * [**Batch From History**](nodes-batch-from-history)
     * [**Batch Nodes**](nodes-batch)
+        * [Batch Floats](nodes-batch#batch-floats)
     * [Bbox](nodes-bbox)
     * [Bbox From Mask](nodes-bbox-from-mask)
     * [Blur](nodes-blur)
