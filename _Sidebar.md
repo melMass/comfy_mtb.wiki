@@ -33,7 +33,6 @@
     * [Load Face Analysis Model](nodes-load-face-analysis-model)
     * [Load Face Enhance Model](nodes-load-face-enhance-model)
     * [Load Face Swap Model](nodes-load-face-swap-model)
-    * [Load Film Model](nodes-load-film-model)
     * [Load Image From Url](nodes-load-image-from-url)
     * [Load Image Sequence](nodes-load-image-sequence)
     * [Mask To Image](nodes-mask-to-image)
