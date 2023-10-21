@@ -8,7 +8,7 @@
     * [**Batch From History**](nodes-batch-from-history)
     * [**Batch Nodes**](nodes-batch)
         * [Batch Floats](nodes-batch#batch-floats)
-            * [Batch Float](nodes-batch##batch-float)
+            * [Batch Float](nodes-batch#batch-float)
     * [Bbox](nodes-bbox)
     * [Bbox From Mask](nodes-bbox-from-mask)
     * [Blur](nodes-blur)
