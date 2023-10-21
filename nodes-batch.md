@@ -33,16 +33,15 @@ Visualize values over time
 ## Batch Transforms
 Batch transforms are usually paired with Batch values (for now only float exists in mtb)
 
-|batch transform applied to an OpenPose image | fed to animateDiff|
-|-|-|
-|![bcb1e1e959](https://github.com/melMass/comfy_mtb/assets/7041726/d9f3fc5d-b008-4ab8-9228-676da2661880)|![AnimateDiff_00041_](https://github.com/melMass/comfy_mtb/assets/7041726/e2c68565-3f92-476d-ba59-02235063921d)|
-
-
 ### Batch Shake
 Applies a shaking effect to batches of images simulating a camera shaking effect
 
 ### Batch Transform
 This is exactly like the [Transform Image](nodes-transform-image) node, but it accepts batch values as input
+|batch transform applied to an OpenPose image | fed to animateDiff|
+|-|-|
+|![bcb1e1e959](https://github.com/melMass/comfy_mtb/assets/7041726/d9f3fc5d-b008-4ab8-9228-676da2661880)|![AnimateDiff_00041_](https://github.com/melMass/comfy_mtb/assets/7041726/e2c68565-3f92-476d-ba59-02235063921d)|
+
 
 ### Batch Shape
 Generates a batch of 2D shapes with optional shading (experimental)
