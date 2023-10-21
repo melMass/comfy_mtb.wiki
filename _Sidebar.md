@@ -17,7 +17,7 @@
     * [**Deep Bump**](nodes-deep-bump)
     * [Export With Ffmpeg](nodes-export-with-ffmpeg)
     * [Face Swap](nodes-face-swap)
-    * [Film Interpolation](nodes-film-interpolation)
+    * [**Film Interpolation**](nodes-film-interpolation)
     * [Fit Number](nodes-fit-number)
     * [Float To Number](nodes-float-to-number)
     * [**Get Batch From History**](nodes-get-batch-from-history)
