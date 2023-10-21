@@ -19,6 +19,12 @@ Assembles multiple batches of floats into a single stream (batch)
 
 Fills a batch float with a single value until it reaches the target length
 
+### Plot Batch Float
+
+Visualize values over time
+
+![](https://user-images.githubusercontent.com/7041726/277020017-450f6b4e-4e41-4e06-84e7-bc1a70ad4bdd.png)
+
 ## Batch Transforms
 Batch transforms are usually paired with Batch values (for now only float exists in mtb)
 
