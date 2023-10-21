@@ -5,8 +5,7 @@ Those nodes are meant to be generic enough to build upon yet they are mainly bui
 
 ## Batch Floats
 Batch float (`FLOATS` type) are basically a series of value, a list of floats. You can think of it as an analogy to image batches but using numbers instead of images. This can be used to manipulate batches with different values based on the batch index
-![bounce](https://github.com/melMass/comfy_mtb/assets/7041726/dd644252-24a9-49a4-861a-4361b059d278)
-
+![batch_nodes](https://github.com/melMass/comfy_mtb/assets/7041726/0a3a85d2-7b12-43f3-8997-ec57137cabf2)
 
 
 
