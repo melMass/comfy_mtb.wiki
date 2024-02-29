@@ -1,4 +1,7 @@
 # Comfy MTB
+
+The nodes strikethroughs are just not documented yet so it's easier to spot empty wiki pages.
+
 * [Home](home)
 * [Examples](Examples)
 ---
