@@ -59,7 +59,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
     * [**Stack Images**](nodes-stack-images)
     * [~~String Replace~~](nodes-string-replace)
     * [**Styles Loader**](nodes-styles-loader)
-    * [~~Text To Image~~](nodes-text-to-image)
+    * [**Text To Image**](nodes-text-to-image)
     * [~~Transform Image~~](nodes-transform-image)
     * [~~Uncrop~~](nodes-uncrop)
     * [~~Unsplash Image~~](nodes-unsplash-image)
