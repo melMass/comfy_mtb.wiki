@@ -2,6 +2,7 @@
 
 Constant color images of a given size can also be used to mask images.
 
+This example uses [VHS Nodes](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) for animation preview
 ![batch_shapes](https://github.com/melMass/comfy_mtb/assets/7041726/a1aa62c5-f8cb-4f90-a14a-f7260a982e5a)
 
 **Workflow**: 
