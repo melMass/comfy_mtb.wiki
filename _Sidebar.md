@@ -23,7 +23,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
     * [~~Bbox From Mask~~](nodes-bbox-from-mask)
     * [~~Blur~~](nodes-blur)
     * [~~Color Correct~~](nodes-color-correct)
-    * [~~Colored Image~~](nodes-colored-image)
+    * [Colored Image](nodes-colored-image)
     * [~~Concat Images~~](nodes-concat-images)
     * [~~Crop~~](nodes-crop)
     * [**Debug**](nodes-debug)
