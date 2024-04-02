@@ -21,7 +21,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
             * [Batch Transform](nodes-batch#batch-transform)
     * [~~Bbox~~](nodes-bbox)
     * [~~Bbox From Mask~~](nodes-bbox-from-mask)
-    * [~~Blur~~](nodes-blur)
+    * [Blur](nodes-blur)
     * [~~Color Correct~~](nodes-color-correct)
     * [Colored Image](nodes-colored-image)
     * [~~Concat Images~~](nodes-concat-images)
