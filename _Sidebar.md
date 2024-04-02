@@ -8,6 +8,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
 * [Nodes](nodes)
     * [**Animation Builder**](nodes-animation-builder)
     * [~~Any To String~~](nodes-any-to-string)
+    * [Apply Text Template](nodes-apply-text-template)
     * [**Batch From History**](nodes-batch-from-history)
     * [**Batch Nodes**](nodes-batch)
         * [Batch Floats](nodes-batch#batch-floats)
