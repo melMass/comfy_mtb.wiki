@@ -1,3 +1,5 @@
+# Text To Image
+
 Turn text into an image with automatic wrapping.
 You can still control the offset and coverage of the wrap:
 

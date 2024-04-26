@@ -1,3 +1,5 @@
+# Stack Images
+
 A simple way to stack images either horizontally or vertically. Stack image uses [dynamic inputs](web-dynamic-inputs).
 
 It outputs RGBA tensors and supports RGB or RGBA as input (normalized to RGBA internally). If the image dimensions don't match they must at least match:

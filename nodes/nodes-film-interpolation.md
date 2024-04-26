@@ -1,3 +1,5 @@
+# Film Interpolation
+
 > **Warning**
 > This is part of the `optional` nodes, if you are on linux or mac you can skip this warning, on windows I would recommend looking into alternative like [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) 
 
