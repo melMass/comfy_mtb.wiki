@@ -48,6 +48,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
     * [Load Image Sequence](nodes-load-image-sequence)
     * [Mask To Image](nodes-mask-to-image)
     * [**Model Patch Seamless**](nodes-model-patch-seamless)
+    * [**Model Pruner**](nodes-model-pruner)
     * [Qr Code](nodes-qr-code)
     * [Restore Face](nodes-restore-face)
     * [Save Gif](nodes-save-gif)
