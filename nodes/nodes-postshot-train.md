@@ -1,8 +1,13 @@
 # Potshot Train
 
+https://github.com/user-attachments/assets/fcaf4163-28c7-4768-a785-bc794fca3ec0
+
+
 Wrapper around the [Potshot](https://www.jawset.com/) CLI. 
 You must first run the GUI at least once and login.
 If you use a custom install location you can specify it in **Settings > MTB**
+
+
 
 ## Radiance Field Profile
 
