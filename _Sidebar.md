@@ -50,7 +50,7 @@ The nodes strikethroughs are just not documented yet so it's easier to spot empt
     * [**Model Patch Seamless**](nodes-model-patch-seamless)
     * [**Model Pruner**](nodes-model-pruner)
     * [Qr Code](nodes-qr-code)
-    * [Potshot Train](nodes-potshot-train)
+    * [Potshot Train](nodes-postshot-train)
     * [Restore Face](nodes-restore-face)
     * [Save Gif](nodes-save-gif)
     * [Save Image Grid](nodes-save-image-grid)
